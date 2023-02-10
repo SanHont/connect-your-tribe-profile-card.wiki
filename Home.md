@@ -8,10 +8,9 @@ Er viel niet heel veel te ontwerpen. Ik heb mijn bestaande visitekaartje die ik 
 
 ## 🛠 Bouwen
 Zoals ik al eerder heb aangegeven heb ik het kaartje uit week 1 overgenomen en toen gewoon omgezet zodat die met onze nieuwe bestanden zou werken.
-Hierdoor heb ik dus weinig nieuws gebouwd. Wat ik wel nieuw heb gebouwd is het gebruiken van een API, voor sommige onderdelen zoals bijvoorbeeld mijn naam en bio.
-<img src="https://user-images.githubusercontent.com/112860052/218084873-2e55cdd5-8d71-4450-aa10-06804a678cb0.png" width="40%">
+Hierdoor heb ik dus weinig nieuws gebouwd. Wat ik wel nieuw heb gebouwd is het gebruiken van een API, voor sommige onderdelen zoals bijvoorbeeld mijn naam en bio. Dit kun je hier terug zien.
 
-Dit kun je hier terug zien.
+<img src="https://user-images.githubusercontent.com/112860052/218084873-2e55cdd5-8d71-4450-aa10-06804a678cb0.png" width="40%">
 
 ## 📲 Integreren
 Met het integreren moesten we het bij deze opdracht op een andere manier doen, we konden de website niet meer via github pages online zetten. We moesten nu gaan experimenteren met cyclic. Dit werkte wel makkelijk vond ik en het was leuk om iets nieuws te leren. 
