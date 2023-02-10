@@ -10,6 +10,7 @@ Er viel niet heel veel te ontwerpen. Ik heb mijn bestaande visitekaartje die ik 
 Zoals ik al eerder heb aangegeven heb ik het kaartje uit week 1 overgenomen en toen gewoon omgezet zodat die met onze nieuwe bestanden zou werken.
 Hierdoor heb ik dus weinig nieuws gebouwd. Wat ik wel nieuw heb gebouwd is het gebruiken van een API, voor sommige onderdelen zoals bijvoorbeeld mijn naam en bio.
 <img src="https://user-images.githubusercontent.com/112860052/218084873-2e55cdd5-8d71-4450-aa10-06804a678cb0.png" width="40%">
+
 Dit kun je hier terug zien.
 
 ## 📲 Integreren
